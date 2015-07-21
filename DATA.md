@@ -4,6 +4,10 @@
 
 포퐁 API 중에 뭘 사용할지...
 
+https://github.com/teampopong/data-assembly
+https://github.com/teampopong/data-assembly/blob/master/assembly.csv
+이 파일에 19대 국회의원 정보와 선거구가 들어있네요...
+
 의원
 http://api.popong.com/v0.1/person/?api_key=test
 
