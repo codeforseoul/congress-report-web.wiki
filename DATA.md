@@ -130,4 +130,4 @@ https://github.com/codeforseoul/congress-report-web/blob/develop/data_crawler/id
 
 * "popong_idx": 19601167, // 포퐁 의원 id
 * "assembly_idx": 9770703, // 이건 포퐁 데이터 url에 dept_cd라는 매개변수에 가져옴
-* "open_assembly_idx": 775, // 참여연대 의정감시센터가 자체 제작하여 운영하고 있는 국회감시전문사이트 http://watch.peoplepower21.org
+* "open_assembly_idx": 775, // 참여연대 의정감시센터가 자체 제작하여 운영하고 있는 국회감시전문사이트 http://watch.peoplepower21.org 열려라 국회
