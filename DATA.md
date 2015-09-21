@@ -126,8 +126,8 @@ https://github.com/teampopong/data-assembly
 관련 코드:
 https://github.com/codeforseoul/congress-report-web/blob/develop/data_crawler/idx_appender.py
 
-"popong_idx": 19601167,
-// 이건 포퐁 데이터 url에 dept_cd라는 매개변수에 가져옴
-"assembly_idx": 9770703,
-// 참여연대 의정감시센터가 자체 제작하여 운영하고 있는 국회감시전문사이트 http://watch.peoplepower21.org
-"open_assembly_idx": 775, 
+* "popong_idx": 19601167,
+* // 이건 포퐁 데이터 url에 dept_cd라는 매개변수에 가져옴
+* "assembly_idx": 9770703,
+* // 참여연대 의정감시센터가 자체 제작하여 운영하고 있는 국회감시전문사이트 http://watch.peoplepower21.org
+* "open_assembly_idx": 775, 
