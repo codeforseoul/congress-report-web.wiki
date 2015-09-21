@@ -58,3 +58,76 @@ https://github.com/teampopong/data-assembly
 
 - 출석률?
 - 의안발의?
+
+
+
+## [포퐁 데이터 - assembly.json](https://github.com/codeforseoul/congress-report-web/blob/develop/data_crawler/assembly.json)
+
+```
+[
+  {
+    "birth": "1960-06-04",
+    "popong_idx": '',
+    "committee": "안전행정위원회",
+    "experience": "* 마산공업고등학교 졸업 (26회)||* 창원대 행정학 졸업||* 창원대 대학원 행정학 박사 졸업||||* 제7대 경남도의회 의원||* 제7대 경남도의회 기획행정위원회 위원장||||* 제8대 경남도의회 의원||* 제8대 경남도의회 한나라당 원내대표||||* 한나라당 경남도당 대변인||* 한나라당 중앙교육원 부원장||||* 새누리당 경남도당 수석부대변인||* 새누리당 경남도당 수석부위원장||* 現 새누리당 경남도당 위원장||||* 예산결산특별위원회 위원||* 국회운영위 위원||* 現 국회안전행정위원회 위원",
+    "name_kr": "강기윤",
+    "off_phone": "02-784-1322",
+    "when_elected": "초선( 19대 )",
+    "party": "새누리당",
+    "pr_secrs": "박병규 , 이순우",
+    "district": "경남 창원시성산구",
+    "open_assembly_idx": '',
+    "aides": "강종길 , 김태훈",
+    "name_en": "KANG Gi Yun",
+    "sc_secrs": "박응서 , 안현성 , 이유진",
+    "name_cn": "姜起潤",
+    "url": "http://www.assembly.go.kr/assm/memPop/memPopup.do?dept_cd=9770703",
+    "email": "ggotop@assembly.go.kr",
+    "homepage": "http://www.강기윤.kr",
+    "assembly_idx": '',
+    "hobby": "",
+    "photo": "http://www.assembly.go.kr/photo/9770703.jpg",
+  },
+]
+```
+
+## [수정 데이터 - modified_assembly.json](https://github.com/codeforseoul/congress-report-web/blob/develop/modified_assembly.json)
+
+```
+[
+  {
+    "birth": "1960-06-04",
+    "popong_idx": 19601167,
+    "committee": "안전행정위원회",
+    "experience": "* 마산공업고등학교 졸업 (26회)||* 창원대 행정학 졸업||* 창원대 대학원 행정학 박사 졸업||||* 제7대 경남도의회 의원||* 제7대 경남도의회 기획행정위원회 위원장||||* 제8대 경남도의회 의원||* 제8대 경남도의회 한나라당 원내대표||||* 한나라당 경남도당 대변인||* 한나라당 중앙교육원 부원장||||* 새누리당 경남도당 수석부대변인||* 새누리당 경남도당 수석부위원장||* 現 새누리당 경남도당 위원장||||* 예산결산특별위원회 위원||* 국회운영위 위원||* 現 국회안전행정위원회 위원",
+    "name_kr": "강기윤",
+    "off_phone": "02-784-1322",
+    "when_elected": "초선( 19대 )",
+    "party": "새누리당",
+    "pr_secrs": "박병규 , 이순우",
+    "district": "경남 창원시성산구",
+    "open_assembly_idx": 775,
+    "aides": "강종길 , 김태훈",
+    "name_en": "KANG Gi Yun",
+    "sc_secrs": "박응서 , 안현성 , 이유진",
+    "name_cn": "姜起潤",
+    "url": "http://www.assembly.go.kr/assm/memPop/memPopup.do?dept_cd=9770703",
+    "email": "ggotop@assembly.go.kr",
+    "homepage": "http://www.강기윤.kr",
+    "assembly_idx": 9770703,
+    "hobby": "",
+    "photo": "http://www.assembly.go.kr/photo/9770703.jpg"
+  }
+]
+```
+
+추가 데이터 질의를 위해 포퐁, 국회, 피플파워21 서비스의 아이디를 가져온다.
+
+관련 코드:
+https://github.com/codeforseoul/congress-report-web/blob/develop/data_crawler/idx_appender.py
+
+"popong_idx": 19601167,
+// 이건 포퐁 데이터 url에 dept_cd라는 매개변수에 가져옴
+"assembly_idx": 9770703,
+// 참여연대 의정감시센터가 자체 제작하여 운영하고 있는 국회감시전문사이트 http://watch.peoplepower21.org
+"open_assembly_idx": 775, 
